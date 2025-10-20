@@ -462,7 +462,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -544,13 +544,16 @@
         "24V"
       ],
       "HEATER OUT": [
-        "24V"
+        "48V"
+      ],
+      "Net-(D2-K)": [
+        "48V"
       ],
       "Net-(F1-Pad2)": [
         "24V"
       ],
       "Net-(J2--)": [
-        "24V"
+        "48V"
       ],
       "Net-(J2-Pin_2)": [
         "24V"
@@ -559,8 +562,7 @@
         "24V"
       ],
       "SHUNT HIGH": [
-        "24V",
-        "DEF2"
+        "48V"
       ]
     },
     "netclass_patterns": [
